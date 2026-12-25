@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gestion d'une bibliothèque - Étape 1
 
 1. Dans SQL Server : CREATE DATABASE Bibliotheque;
@@ -8,3 +9,6 @@
 - entity/   : les tables
 - dao/      : lecture et écriture (aucune règle métier)
 - services/ : règles du prêt et du retour (début de l'étape 2)
+=======
+# Projet_JAVA
+>>>>>>> 22350c9490cdf71f74ea43bf9e15c3db864d3ecd
