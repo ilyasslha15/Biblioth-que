@@ -25,7 +25,7 @@ public class Category {
     private String description;
 
     @OneToMany(mappedBy = "category")
-    //Cela permet d'écrire : tous les livres du rayon
+    //Cela permet d'écrire : tous les livres du rayone
     private List<Book> books = new ArrayList<>();
 
     public Category(String name, String description) {
